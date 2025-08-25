@@ -1,0 +1,29 @@
+{
+  "tipo": "usuarios",
+  "data_processamento": "2025-08-24T22:51:54.442576",
+  "total_registros": 50,
+  "registros_validos": 50,
+  "registros_invalidos": 0,
+  "taxa_qualidade": 100.0,
+  "erros_por_campo": {},
+  "distribuicao_por_estado": {
+    "SP": 2,
+    "RJ": 2,
+    "MG": 2,
+    "PR": 2,
+    "RS": 2,
+    "DF": 2,
+    "BA": 2,
+    "PE": 3,
+    "PA": 3,
+    "GO": 1,
+    "ES": 2,
+    "RN": 2,
+    "MA": 2,
+    "AM": 2,
+    "MS": 2,
+    "MT": 2,
+    "PB": 2,
+    "CE": 1
+  }
+}

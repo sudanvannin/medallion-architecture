@@ -1,0 +1,32 @@
+{
+  "tipo": "produtos",
+  "data_processamento": "2025-08-24T22:51:54.461603",
+  "total_registros": 25,
+  "registros_validos": 25,
+  "registros_invalidos": 0,
+  "taxa_qualidade": 100.0,
+  "erros_por_campo": {},
+  "distribuicao_por_categoria": {
+    "Eletrônicos": 6,
+    "Informática": 2,
+    "Esportes": 4,
+    "Livros": 3,
+    "Casa e Cozinha": 3,
+    "Móveis": 1,
+    "Beleza": 1,
+    "Games": 1,
+    "Acessórios": 2,
+    "Eletrodomésticos": 2
+  },
+  "faixa_preco_distribution": {
+    "Premium": 7,
+    "Médio": 9,
+    "Baixo": 3,
+    "Alto": 6
+  },
+  "disponibilidade_estoque": {
+    "com_estoque": 25,
+    "sem_estoque": 0,
+    "estoque_nao_informado": 0
+  }
+}
