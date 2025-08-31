@@ -1,0 +1,46 @@
+{
+  "gestao_estoque": {
+    "produtos_sem_estoque": 0,
+    "produtos_estoque_baixo": 1,
+    "giro_estimado": "Médio"
+  },
+  "performance_categoria": {
+    "preco": {
+      "Acessórios": 449.989990234375,
+      "Beleza": 599.989990234375,
+      "Casa e Cozinha": 453.3233337402344,
+      "Eletrodomésticos": 1449.989990234375,
+      "Eletrônicos": 2999.989990234375,
+      "Esportes": 499.989990234375,
+      "Games": 3999.989990234375,
+      "Informática": 1494.989990234375,
+      "Livros": 86.56665802001953,
+      "Móveis": 399.989990234375
+    },
+    "avaliacao": {
+      "Acessórios": 4.449999809265137,
+      "Beleza": 4.699999809265137,
+      "Casa e Cozinha": 4.566666603088379,
+      "Eletrodomésticos": 4.350000381469727,
+      "Eletrônicos": 4.633333206176758,
+      "Esportes": 4.5,
+      "Games": 4.800000190734863,
+      "Informática": 4.449999809265137,
+      "Livros": 4.833333492279053,
+      "Móveis": 4.199999809265137
+    },
+    "estoque": {
+      "Acessórios": 106,
+      "Beleza": 18,
+      "Casa e Cozinha": 170,
+      "Eletrodomésticos": 75,
+      "Eletrônicos": 141,
+      "Esportes": 188,
+      "Games": 8,
+      "Informática": 117,
+      "Livros": 139,
+      "Móveis": 42
+    }
+  },
+  "data_processamento": "2025-08-26T21:21:48.325185"
+}

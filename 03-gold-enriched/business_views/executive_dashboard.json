@@ -1,0 +1,24 @@
+{
+  "kpis_principais": {
+    "total_usuarios": 50,
+    "total_produtos": 25,
+    "receita_potencial": 796867.4493865967,
+    "produtos_top_rating": 17
+  },
+  "alertas": [
+    {
+      "tipo": "Estoque",
+      "severidade": "Alta",
+      "descricao": "0 produtos sem estoque",
+      "acao_recomendada": "Revisar política de reposição"
+    }
+  ],
+  "oportunidades": [
+    {
+      "tipo": "Expansão Geográfica",
+      "descricao": "Região Nordeste tem maior concentração",
+      "potencial": "Alto"
+    }
+  ],
+  "data_processamento": "2025-08-26T21:21:48.276436"
+}

@@ -1,0 +1,38 @@
+{
+  "periodo": "mensal",
+  "data_referencia": "2025-08",
+  "kpis": {
+    "total_usuarios": 50,
+    "total_produtos": 25,
+    "valor_inventario": 796867.4493865967,
+    "ticket_medio": 1336.3790283203125
+  },
+  "segmentacao": {
+    "usuarios_por_regiao": {
+      "Nordeste": 12,
+      "Sudeste": 8,
+      "Centro-Oeste": 7,
+      "Norte": 5,
+      "Sul": 4
+    },
+    "produtos_por_categoria": {
+      "Eletrônicos": 6,
+      "Esportes": 4,
+      "Casa e Cozinha": 3,
+      "Livros": 3,
+      "Eletrodomésticos": 2,
+      "Acessórios": 2,
+      "Informática": 2,
+      "Beleza": 1,
+      "Games": 1,
+      "Móveis": 1
+    },
+    "produtos_por_faixa_preco": {
+      "Médio": 9,
+      "Premium": 7,
+      "Alto": 6,
+      "Baixo": 3
+    }
+  },
+  "data_processamento": "2025-08-26T21:21:48.270632"
+}

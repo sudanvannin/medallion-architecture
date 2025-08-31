@@ -14,7 +14,7 @@
     "uf": "SP",
     "regiao": "Sudeste",
     "ddd": "11",
-    "data_processamento": "2025-08-24T22:51:50.547261",
+    "data_processamento": "2025-08-26T21:01:11.683869",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -33,7 +33,7 @@
     "uf": "RJ",
     "regiao": "Sudeste",
     "ddd": "21",
-    "data_processamento": "2025-08-24T22:51:50.547261",
+    "data_processamento": "2025-08-26T21:01:11.683869",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -52,7 +52,7 @@
     "uf": "MG",
     "regiao": "Sudeste",
     "ddd": "31",
-    "data_processamento": "2025-08-24T22:51:50.547261",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -71,7 +71,7 @@
     "uf": "PR",
     "regiao": "Sul",
     "ddd": "41",
-    "data_processamento": "2025-08-24T22:51:50.547261",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -90,7 +90,7 @@
     "uf": "RS",
     "regiao": "Sul",
     "ddd": "51",
-    "data_processamento": "2025-08-24T22:51:50.547261",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -109,7 +109,7 @@
     "uf": "DF",
     "regiao": "Centro-Oeste",
     "ddd": "61",
-    "data_processamento": "2025-08-24T22:51:50.547261",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -128,7 +128,7 @@
     "uf": "BA",
     "regiao": "Nordeste",
     "ddd": "71",
-    "data_processamento": "2025-08-24T22:51:50.547261",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -147,7 +147,7 @@
     "uf": "PE",
     "regiao": "Nordeste",
     "ddd": "81",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -166,7 +166,7 @@
     "uf": "PA",
     "regiao": "Norte",
     "ddd": "91",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -185,7 +185,7 @@
     "uf": "GO",
     "regiao": "Centro-Oeste",
     "ddd": "62",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -204,7 +204,7 @@
     "uf": "ES",
     "regiao": "Sudeste",
     "ddd": "27",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -223,7 +223,7 @@
     "uf": "RN",
     "regiao": "Nordeste",
     "ddd": "84",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -242,7 +242,7 @@
     "uf": "MA",
     "regiao": "Nordeste",
     "ddd": "98",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -261,7 +261,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -280,7 +280,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -299,7 +299,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -318,7 +318,7 @@
     "uf": "AM",
     "regiao": "Norte",
     "ddd": "92",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.684868",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -337,7 +337,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -356,7 +356,7 @@
     "uf": "MS",
     "regiao": "Centro-Oeste",
     "ddd": "67",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -375,7 +375,7 @@
     "uf": "MT",
     "regiao": "Centro-Oeste",
     "ddd": "65",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -394,7 +394,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -413,7 +413,7 @@
     "uf": "PB",
     "regiao": "Nordeste",
     "ddd": "83",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -432,7 +432,7 @@
     "uf": "CE",
     "regiao": "Nordeste",
     "ddd": "85",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -451,7 +451,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -470,7 +470,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -489,7 +489,7 @@
     "uf": "PE",
     "regiao": "Nordeste",
     "ddd": "81",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -508,7 +508,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -527,7 +527,7 @@
     "uf": "PA",
     "regiao": "Norte",
     "ddd": "91",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -546,7 +546,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -565,7 +565,7 @@
     "uf": "PA",
     "regiao": "Norte",
     "ddd": "91",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -584,7 +584,7 @@
     "uf": "PE",
     "regiao": "Nordeste",
     "ddd": "81",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -603,7 +603,7 @@
     "uf": "BA",
     "regiao": "Nordeste",
     "ddd": "71",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -622,7 +622,7 @@
     "uf": "DF",
     "regiao": "Centro-Oeste",
     "ddd": "61",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -641,7 +641,7 @@
     "uf": "RS",
     "regiao": "Sul",
     "ddd": "51",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -660,7 +660,7 @@
     "uf": "PR",
     "regiao": "Sul",
     "ddd": "41",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -679,7 +679,7 @@
     "uf": "MG",
     "regiao": "Sudeste",
     "ddd": "31",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -698,7 +698,7 @@
     "uf": "RJ",
     "regiao": "Sudeste",
     "ddd": "21",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -717,7 +717,7 @@
     "uf": "SP",
     "regiao": "Sudeste",
     "ddd": "11",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -736,7 +736,7 @@
     "uf": "ES",
     "regiao": "Sudeste",
     "ddd": "27",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -755,7 +755,7 @@
     "uf": "RN",
     "regiao": "Nordeste",
     "ddd": "84",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -774,7 +774,7 @@
     "uf": "MA",
     "regiao": "Nordeste",
     "ddd": "98",
-    "data_processamento": "2025-08-24T22:51:50.548257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -793,7 +793,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.549257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -812,7 +812,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.549257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -831,7 +831,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.549257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -850,7 +850,7 @@
     "uf": "AM",
     "regiao": "Norte",
     "ddd": "92",
-    "data_processamento": "2025-08-24T22:51:50.549257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -869,7 +869,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.549257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -888,7 +888,7 @@
     "uf": "MS",
     "regiao": "Centro-Oeste",
     "ddd": "67",
-    "data_processamento": "2025-08-24T22:51:50.549257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -907,7 +907,7 @@
     "uf": "MT",
     "regiao": "Centro-Oeste",
     "ddd": "65",
-    "data_processamento": "2025-08-24T22:51:50.549257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -926,7 +926,7 @@
     "uf": null,
     "regiao": null,
     "ddd": null,
-    "data_processamento": "2025-08-24T22:51:50.549257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   },
@@ -945,7 +945,7 @@
     "uf": "PB",
     "regiao": "Nordeste",
     "ddd": "83",
-    "data_processamento": "2025-08-24T22:51:50.549257",
+    "data_processamento": "2025-08-26T21:01:11.685373",
     "validacao_ok": true,
     "erros_validacao": null
   }
