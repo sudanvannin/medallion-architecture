@@ -1,5 +1,7 @@
 # Arquitetura Medallion - Pipeline de Dados
 
+> Os arquivos em `01-bronze-raw/`, `02-silver-validated/` e `03-gold-enriched/` são dados de exemplo versionados para que o resultado de cada camada possa ser inspecionado sem rodar o pipeline.
+
 Pipeline de dados implementando a arquitetura Medallion (Bronze -> Silver -> Gold) para processamento de dados de usuários e produtos.
 
 ## Estrutura do Projeto
@@ -41,6 +43,8 @@ medallion-architecture/
 │   ├── silver/                      # Scripts da camada Silver
 │   │   ├── normalize_to_silver.py  # Normalização e validação
 │   │   └── ingest_to_postgres.py   # Ingestão no PostgreSQL
+│   ├── gold/                        # Scripts da camada Gold
+│   │   └── gold_ideal_standalone.py # Modelagem dimensional (versão standalone)
 │   ├── config/                      # Configurações
 │   │   └── settings.py             # Configurações centralizadas
 │   └── utils/                       # Utilitários
@@ -49,11 +53,9 @@ medallion-architecture/
 │   ├── 02_create_silver_tables.sql  # Tabelas da camada Silver
 │   └── 03_create_gold_tables.sql    # Tabelas da camada Gold
 ├── scripts/                         # Scripts de configuração
-│   ├── docker-compose.yml          # PostgreSQL e pgAdmin
-│   └── sql/                        # Scripts SQL complementares
-├── tests/                           # Testes
-├── logs/                           # Diretório de logs
-├── gold_ideal_standalone.py        # Processamento Gold (script principal)
+│   └── docker-compose.yml          # PostgreSQL e pgAdmin
+├── docs/                            # Documentação da camada Gold
+├── process_gold_dimensional.py     # Processamento Gold (script principal)
 ├── run_pipeline.py                 # Orquestrador completo do pipeline
 └── requirements.txt                # Dependências Python
 ```
@@ -80,7 +82,7 @@ cd scripts
 docker compose up -d
 ```
 
-#### Acessos:
+#### Acessos (credenciais apenas para desenvolvimento local):
 - **PostgreSQL**: localhost:5432
   - Database: medallion_db
   - Usuario: admin
