@@ -35,25 +35,23 @@ medallion-architecture/
 │   └── ml_features/                 # Features para Machine Learning
 │       ├── customer_segments.parquet # Segmentação de clientes
 │       └── product_recommendations.parquet # Features de recomendação
+├── docs/
+│   └── gold_layer_architecture.md   # Arquitetura de referência da camada Gold
 ├── src/                             # Código Fonte
 │   ├── bronze/                      # Scripts da camada Bronze
 │   │   └── get_data.py             # Extração e enriquecimento de dados
 │   ├── silver/                      # Scripts da camada Silver
 │   │   ├── normalize_to_silver.py  # Normalização e validação
 │   │   └── ingest_to_postgres.py   # Ingestão no PostgreSQL
-│   ├── config/                      # Configurações
-│   │   └── settings.py             # Configurações centralizadas
-│   └── utils/                       # Utilitários
-├── sql/                             # Scripts SQL
+│   └── config/                      # Configurações
+│       └── settings.py             # Configurações centralizadas (lê o .env)
+├── sql/                             # Scripts SQL (executados na criação do container)
 │   ├── 01_create_schemas.sql        # Criação de schemas
 │   ├── 02_create_silver_tables.sql  # Tabelas da camada Silver
 │   └── 03_create_gold_tables.sql    # Tabelas da camada Gold
-├── scripts/                         # Scripts de configuração
-│   ├── docker-compose.yml          # PostgreSQL e pgAdmin
-│   └── sql/                        # Scripts SQL complementares
-├── tests/                           # Testes
-├── logs/                           # Diretório de logs
-├── gold_ideal_standalone.py        # Processamento Gold (script principal)
+├── scripts/
+│   └── docker-compose.yml          # PostgreSQL e pgAdmin
+├── process_gold_dimensional.py     # Processamento Gold (modelagem dimensional)
 ├── run_pipeline.py                 # Orquestrador completo do pipeline
 └── requirements.txt                # Dependências Python
 ```
@@ -91,24 +89,14 @@ docker compose up -d
 
 ### 4. Configuração de Ambiente
 
-Crie um arquivo `.env` na raiz do projeto:
+O arquivo `.env` é opcional: sem ele, a ingestão usa os mesmos valores do `docker-compose.yml`. Para apontar para outro banco, crie um `.env` na raiz do projeto:
 
 ```env
-# Caminhos dos dados
-BRONZE_DATA_PATH=01-bronze-raw
-SILVER_DATA_PATH=02-silver-validated
-GOLD_DATA_PATH=03-gold-enriched
-
-# Configuração do banco
 DB_HOST=localhost
 DB_PORT=5432
 DB_NAME=medallion_db
 DB_USER=admin
 DB_PASSWORD=admin123
-
-# Logging
-LOG_LEVEL=INFO
-LOG_PATH=logs
 ```
 
 ## Execução do Pipeline
@@ -118,6 +106,8 @@ LOG_PATH=logs
 ```bash
 python run_pipeline.py
 ```
+
+O orquestrador verifica as dependências, sobe o PostgreSQL se o Docker estiver rodando e executa Bronze, Silver, ingestão e Gold em sequência. Sem Docker, a ingestão é pulada e as demais etapas rodam normalmente.
 
 ### Execução por Camadas
 
@@ -146,7 +136,7 @@ python process_gold_dimensional.py
 ### Camada Bronze (Raw)
 - **Objetivo**: Armazenar dados brutos sem transformação
 - **Formatos**: CSV, JSON
-- **Fontes**: 
+- **Fontes**:
   - Arquivo CSV de usuários
   - API ViaCEP para enriquecimento de endereços
   - Arquivo JSON de produtos
@@ -225,9 +215,12 @@ python process_gold_dimensional.py
 - `silver.products`: Produtos validados
 
 ### Tabelas Gold
-- `gold.daily_metrics`: Métricas diárias consolidadas
-- `gold.user_demographics`: Demografia de usuários
-- `gold.product_summary`: Resumo de produtos
+Criadas por `sql/03_create_gold_tables.sql` para consultas analíticas; o pipeline gera a camada Gold em Parquet e JSON em `03-gold-enriched/`.
+- `gold.user_metrics_by_state`: Métricas de usuários por estado
+- `gold.product_metrics_by_category`: Métricas de produtos por categoria
+- `gold.age_consumption_analysis`: Consumo por faixa etária e região
+- `gold.brand_ranking`: Ranking de marcas
+- `gold.business_metrics`: Métricas gerais do negócio
 
 ## Features para Machine Learning
 
@@ -248,9 +241,8 @@ python process_gold_dimensional.py
 - **WARNING**: Dados com problemas menores
 - **ERROR**: Falhas que impedem processamento
 
-### Localização
-- Logs salvos em `logs/` por camada
-- Formato timestamp + nível + mensagem
+### Saída
+- Logs exibidos no terminal, no formato timestamp + nível + mensagem
 
 ## Performance
 
@@ -259,4 +251,3 @@ python process_gold_dimensional.py
 - **Tipos otimizados**: Int64, Int16, category, datetime
 - **Indexação**: Colunas de chave para joins rápidos
 - **Pré-agregação**: Métricas calculadas antecipadamente
-
